@@ -1,72 +1,39 @@
-/* ---------- Spider Web Background ---------- */
-const canvas = document.getElementById("web");
-const ctx = canvas.getContext("2d");
+// Year
+document.getElementById("year").textContent = new Date().getFullYear();
 
-function resizeCanvas() {
-  canvas.width = window.innerWidth;
-  canvas.height = window.innerHeight;
-}
-resizeCanvas();
-window.addEventListener("resize", resizeCanvas);
+// Mobile menu
+const burger = document.getElementById("burger");
+const mobileMenu = document.getElementById("mobileMenu");
+burger?.addEventListener("click", () => {
+  mobileMenu.classList.toggle("show");
+});
 
-let points = [];
-const POINTS = 120;
-
-for (let i = 0; i < POINTS; i++) {
-  points.push({
-    x: Math.random() * canvas.width,
-    y: Math.random() * canvas.height,
-    vx: (Math.random() - 0.5) * 0.5,
-    vy: (Math.random() - 0.5) * 0.5
+// Scroll reveal
+const items = document.querySelectorAll(".reveal");
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) e.target.classList.add("show");
   });
-}
+}, { threshold: 0.12 });
+items.forEach(i => obs.observe(i));
 
-function draw() {
-  ctx.clearRect(0, 0, canvas.width, canvas.height);
+// 3D photo tilt
+const card = document.getElementById("photo3d");
+if (card) {
+  const clamp = (v, min, max) => Math.min(max, Math.max(min, v));
 
-  for (let i = 0; i < POINTS; i++) {
-    const p = points[i];
-    p.x += p.vx;
-    p.y += p.vy;
+  card.addEventListener("mousemove", (e) => {
+    const r = card.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width;   // 0..1
+    const y = (e.clientY - r.top) / r.height;   // 0..1
 
-    if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
-    if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+    const rotY = clamp((x - 0.5) * 18, -14, 14);
+    const rotX = clamp((0.5 - y) * 18, -14, 14);
 
-    for (let j = i + 1; j < POINTS; j++) {
-      const p2 = points[j];
-      const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
-
-      if (dist < 120) {
-        ctx.strokeStyle = `rgba(56,189,248,${1 - dist / 120})`;
-        ctx.lineWidth = 0.6;
-        ctx.beginPath();
-        ctx.moveTo(p.x, p.y);
-        ctx.lineTo(p2.x, p2.y);
-        ctx.stroke();
-      }
-    }
-  }
-
-  requestAnimationFrame(draw);
-}
-draw();
-
-/* ---------- Scroll Reveal (FIXED: shows on load too) ---------- */
-const sections = document.querySelectorAll("section");
-
-function revealSections() {
-  const trigger = window.innerHeight * 0.85;
-  sections.forEach((sec) => {
-    const top = sec.getBoundingClientRect().top;
-    if (top < trigger) sec.classList.add("show");
+    card.style.transform = `rotateX(${rotX}deg) rotateY(${rotY}deg)`;
   });
-}
 
-window.addEventListener("scroll", revealSections);
-window.addEventListener("load", revealSections);
-revealSections(); // run once immediately
-
-/* ---------- Button Message ---------- */
-function showMessage() {
-  alert("Welcome to my portfolio ");
+  card.addEventListener("mouseleave", () => {
+    card.style.transform = "rotateX(0deg) rotateY(0deg)";
+  });
 }
