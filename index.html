@@ -1,272 +1,273 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Sai Manoj Akula | Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
+  <title>Sai Manoj Akula — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
 </head>
-
 <body>
-  <!-- Background glow blobs -->
-  <div class="bg-glow"></div>
-  <div class="noise"></div>
 
-  <!-- NAV -->
-  <header class="nav glass">
-    <div class="container nav-inner">
-      <a class="logo" href="#home">
-        <span class=""></span>
-        <span></span>
-      </a>
+  <!-- CUSTOM CURSOR -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
 
-      <nav class="nav-links">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#certifications">Certifications</a>
-        <a href="#contact">Contact</a>
-      </nav>
+  <!-- SCROLL PROGRESS BAR -->
+  <div id="progress"></div>
 
-      
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="ld-title">SMA</div>
+    <div class="ld-bar-bg">
+      <div class="ld-bar" id="lbar"></div>
+    </div>
+    <div class="ld-pct" id="lpct">0%</div>
+  </div>
 
-      <button class="nav-burger" id="burger" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
+  <!-- BACKGROUND -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="grid-bg"></div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="nav-logo">SMA</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-bg-num">01</div>
+
+    <div class="hero-content">
+      <div class="hero-tag">
+        <div class="dot"></div>
+        Available for opportunities
+      </div>
+      <h1 class="hero-name">
+        <span class="name-line1">SAI MANOJ</span>
+        <span class="name-line2" data-t="AKULA">AKULA</span>
+      </h1>
+      <div class="hero-typerow">
+        <em>I AM A</em>
+        <div id="tw"><span class="twc"></span></div>
+      </div>
+      <p class="hero-desc">
+        Master's student in IT &amp; Management — turning raw data into meaningful insights
+        and building AI-powered applications that solve real-world problems.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-fill"><span>See My Work</span></a>
+        <a href="assets/Sai Manoj Akula.pdf" target="_blank" class="btn btn-outline"><span>View Resume</span></a>
+        <a href="#contact" class="btn btn-outline"><span>Contact Me</span></a>
+      </div>
     </div>
 
-    <!-- Mobile menu -->
-    <div class="container mobile-menu" id="mobileMenu">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#certifications">Certifications</a>
-      <a href="#contact">Contact</a>
+    <div class="hero-img-col">
+      <div class="img-frame">
+        <img src="assets/profile.jpg" alt="Sai Manoj Akula"/>
+        <div class="scan"></div>
+        <div class="corner c-tl"></div>
+        <div class="corner c-tr"></div>
+        <div class="corner c-bl"></div>
+        <div class="corner c-br"></div>
+      </div>
     </div>
-  </header>
+  </section>
 
-  <!-- HERO -->
-  <main class="container" id="home">
-    <section class="hero glass reveal">
-      <div class="hero-left">
-       
+  <div class="divline"></div>
 
-        <h1 class="hero-title">
-          Hi, I’m <span class="neon">Sai Manoj Akula</span>
-        </h1>
-
-        
-
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="#projects">See Projects</a>
-          <a class="btn btn-ghost" href="#contact">Contact Me</a>
-          <a class="btn btn-glow" href="assets/My_resume.pdf"target="_blank" rel="noreferrer">View Resume</a>
+  <!-- ── ABOUT ── -->
+  <section id="about">
+    <div class="sw">
+      <p class="eyebrow reveal">About Me</p>
+      <h2 class="s-title reveal">WHO I <em>AM</em></h2>
+      <div class="about-grid">
+        <div class="ab-text reveal-l">
+          <p>I am a graduate student pursuing a <strong>Master's in Information Technology and Management</strong> with a strong interest in Data Analytics and Artificial Intelligence.</p>
+          <p>My work focuses on <strong>transforming raw data into meaningful insights</strong>, developing machine learning models for text classification, and building interactive web applications using Python and Streamlit.</p>
+          <p>I enjoy solving real-world problems through data-driven approaches and continuously improving my technical skills in analytics and AI. Actively seeking opportunities in Software Development, Data Analytics, Machine Learning, and AI-driven application development.</p>
         </div>
-
-        
-      </div>
-
-      <div class="hero-right">
-        <!-- 3D photo card -->
-        <div class="photo-3d" id="photo3d">
-          <div class="photo-ring"></div>
-          <img src="assets/profile.jpg" alt="Sai Manoj Akula" />
-          <div class="photo-glow"></div>
-        </div>
-
-        
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section reveal" id="about">
-      <div class="section-head">
-        <h2>About Me</h2>
-        <p>Quick snapshot of who I am.</p>
-      </div>
-
-    
-        <div class="card glass">
-          <h3>My Story</h3>
-          <p>I am a graduate student pursuing a Master’s in Information Technology and Management with a strong interest in Data Analytics and Artificial Intelligence. I have hands-on experience building real-world projects.</p>
-          <p>My work focuses on transforming raw data into meaningful insights, developing machine learning models for text classification, and building interactive web applications using Python and Streamlit. I enjoy solving real-world problems through data-driven approaches and continuously improving my technical skills in analytics and Artificial Intelligence.</p>
-          <p>I am actively seeking opportunities in Software Developer, Web Development, Data Analytics, Machine Learning, and AI-driven application development where I can apply my skills and contribute to impactful projects.</p>
-        </div>
-
-        
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section class="section reveal" id="skills">
-      <div class="section-head">
-        <h2>Skills</h2>
-        <p>Technologies I use to build and ship.</p>
-      </div>
-
-      
-        <div class="card glass">
-          <h3>Languages</h3><p>Python, HTML, CSS, JavaScript</p> 
-          <h3>Frameworks & Libraries</h3><p>Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, NLTK, Streamlit</p>
-          <h3>Data Analysis</h3><p>Data Cleaning, EDA, Data Visualization, CSV Processing</p>  
-          <h3>Machine Learning & NLP</h3><p>Text Classification, Model Training & Evaluation, TF-IDF, Tokenization, Stemming</p>
-          <h3>Tools</h3><p>Git, GitHub, VS Code</p>
-          </div>
-
-        </div>
-
-        
-
-        
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section class="section reveal" id="projects">
-      <div class="section-head">
-        <h2>Projects</h2>
-        <p>Some work I’m proud of.</p>
-      </div>
-
-      <div class="grid-3">
-        <article class="card glass project">
-          <div class="project-top">
-            <h3>AI Mock Interview App</h3>
-            <span class="badge">🎤</span>
-          </div>
-          <p>🤖 AI / Generative AI Project</p>
-          <p>I built an AI-powered mock interview app that generates personalized interview questions based on the user’s role and resume. It evaluates answers and provides structured feedback using Google Gemini. The project is fully deployed and demonstrates practical AI integration and resume-based personalization.</p>
-
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="https://ai-mock-interview-app-7wdnpplq5qv4dkbaj3gg96.streamlit.app/" target="_blank" rel="noreferrer">Live Demo</a>
-          </div>
-        </article>
-
-        <article class="card glass project">
-          <div class="project-top">
-            <h3>Fake News Detection</h3>
-            <span class="badge">📰</span>
-          </div>
-          <p>🧠 Machine Learning Project</p>
-          <p>Developed and deployed a machine learning-based Fake News Detection web application using Python and Streamlit. The system classifies news articles as Real or Fake using TF-IDF and Logistic Regression, features a custom news-themed UI with CSS styling, and is deployed live via Streamlit Cloud.</p>
-          
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="https://fake-news-research-ywgyguffgq2yfpkujtumyx.streamlit.app/" target="_blank" rel="noreferrer">Live Demo</a>
-            <a class="btn btn-glow" href="dataset/dataset.csv" download>Dataset</a>
-          </div>
-        </article>
-
-        <article class="card glass project">
-          <div class="project-top">
-            <h3>Social Media Analytics</h3>
-            <span class="badge">📊</span>
-          </div>
-          <p>📊 Data Analytics Project</p>
-          <p>Built and deployed an Instagram Analytics Dashboard using Python and Streamlit to analyze post performance and engagement. Created key metrics and interactive visualizations to understand reach, hashtag impact, and audience behavior, helping improve content strategy through data-driven insights.</p>
-          
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="https://instagram-analytics-nldjmqis9ljsa3txmwybnw.streamlit.app/" target="_blank" rel="noreferrer">Live Demo</a>
-            <a class="link" href="dataset/Instagram_data.csv" download>Dataset</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- CERTIFICATIONS -->
-    <section class="section reveal" id="certifications">
-      <div class="section-head">
-        <h2>Certifications</h2>
-      </div>
-
-      <div class="grid-2">
-        <div class="card glass">
-          <h3>Certification Name</h3>
-          <p>JUNIPER NETWORKS</p>
-           <div class="hero-cta"></div>
-          <a class="btn btn-primary" href="assets/Junos certificate.pdf" target="_blank" rel="noreferrer">View Cretificate</a>
-        </div>
-        <div class="card glass">
-          <h3>Certification Name</h3>
-          <p>ORACLE</p>
-          <div class="hero-cta"></div>
-          <a class="btn btn-primary" href="assets/eCertificate.pdf oracle (2).pdf" target="_blank" rel="noreferrer">View Cretificate</a>
+        <div class="stats stagger reveal-r">
+          <div class="stat"><div class="sn" data-count="3">0</div><div class="sl">Live Projects</div></div>
+          <div class="stat"><div class="sn" data-count="2">0</div><div class="sl">Certifications</div></div>
+          <div class="stat"><div class="sn">AI</div><div class="sl">Specialization</div></div>
+          <div class="stat"><div class="sn">∞</div><div class="sl">Drive to Learn</div></div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- CONTACT -->
-    <section class="section reveal" id="contact">
-      <div class="section-head">
-        <h2>Contact Me</h2>
-        <p>Let’s build something great. Reach out anytime.</p>
+  <div class="divline"></div>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills">
+    <div class="sw">
+      <p class="eyebrow reveal">Tech Stack</p>
+      <h2 class="s-title reveal">MY <em>SKILLS</em></h2>
+      <p class="s-sub reveal">Tools and technologies I use to build, analyze, and ship.</p>
+      <div class="sk-grid stagger">
+        <div class="sk-card">
+          <span class="sk-icon">🐍</span>
+          <h3>Languages</h3>
+          <div class="sk-tags">
+            <span class="sk-tag">Python</span><span class="sk-tag">HTML</span>
+            <span class="sk-tag">CSS</span><span class="sk-tag">JavaScript</span>
+          </div>
+        </div>
+        <div class="sk-card">
+          <span class="sk-icon">📦</span>
+          <h3>Frameworks &amp; Libraries</h3>
+          <div class="sk-tags">
+            <span class="sk-tag">Pandas</span><span class="sk-tag">NumPy</span>
+            <span class="sk-tag">Matplotlib</span><span class="sk-tag">Seaborn</span>
+            <span class="sk-tag">Scikit-learn</span><span class="sk-tag">NLTK</span>
+            <span class="sk-tag">Streamlit</span>
+          </div>
+        </div>
+        <div class="sk-card">
+          <span class="sk-icon">📊</span>
+          <h3>Data Analysis</h3>
+          <div class="sk-tags">
+            <span class="sk-tag">Data Cleaning</span><span class="sk-tag">EDA</span>
+            <span class="sk-tag">Visualization</span><span class="sk-tag">CSV Processing</span>
+          </div>
+        </div>
+        <div class="sk-card">
+          <span class="sk-icon">🤖</span>
+          <h3>ML &amp; NLP</h3>
+          <div class="sk-tags">
+            <span class="sk-tag">Text Classification</span><span class="sk-tag">TF-IDF</span>
+            <span class="sk-tag">Tokenization</span><span class="sk-tag">Stemming</span>
+            <span class="sk-tag">Model Evaluation</span>
+          </div>
+        </div>
+        <div class="sk-card">
+          <span class="sk-icon">🛠️</span>
+          <h3>Tools</h3>
+          <div class="sk-tags">
+            <span class="sk-tag">Git</span><span class="sk-tag">GitHub</span>
+            <span class="sk-tag">VS Code</span>
+          </div>
+        </div>
       </div>
+    </div>
+  </section>
 
-      
-        <div class="card glass contact-card">
-          <h3>Quick Links</h3>
+  <div class="divline"></div>
 
-          <div class="contact-links">
-            <a class="contact-link" href="manoj5170743@gmail.com">
-              <span class="icon" aria-hidden="true">
-                <!-- Email icon -->
-                <svg viewBox="0 0 24 24" fill="none">
-                  <path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6"/>
-                  <path d="m5 7 7 6 7-6" stroke="currentColor" stroke-width="1.6"/>
-                </svg>
-              </span>
-              <span>Email</span>
-              <span class="muted">manoj5170743@gmail.com</span>
-            </a>
+  <!-- ── PROJECTS ── -->
+  <section id="projects">
+    <div class="sw">
+      <p class="eyebrow reveal">Work</p>
+      <h2 class="s-title reveal">SELECTED <em>PROJECTS</em></h2>
+      <p class="s-sub reveal">Live, deployed applications — built end-to-end.</p>
+      <div class="proj-grid stagger">
 
-            <a class="contact-link" href="https://www.linkedin.com/in/sai-manoj-akula-b6622a223?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noreferrer">
-              <span class="icon" aria-hidden="true">
-                <!-- LinkedIn icon -->
-                <svg viewBox="0 0 24 24" fill="none">
-                  <path d="M6.5 9.5V18" stroke="currentColor" stroke-width="1.6"/>
-                  <path d="M6.5 6.5h0.01" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
-                  <path d="M10.5 18v-4.5c0-2 3-2 3 0V18" stroke="currentColor" stroke-width="1.6"/>
-                  <path d="M13.5 13.5c0-2.2 3.5-2.4 3.5.3V18" stroke="currentColor" stroke-width="1.6"/>
-                </svg>
-              </span>
-              <span>LinkedIn</span>
-              <span class="muted">/Sai Manoj Akula</span>
-            </a>
-
-            <a class="contact-link" href="https://github.com/saimanojakula28" target="_blank" rel="noreferrer">
-              <span class="icon" aria-hidden="true">
-                <!-- GitHub icon -->
-                <svg viewBox="0 0 24 24" fill="none">
-                  <path d="M9 19c-4 1.2-4-2-5-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-                  <path d="M15 19v-3c.1-.8-.2-1.6-.8-2 2.6-.3 5.3-1.3 5.3-6a4.7 4.7 0 0 0-1.3-3.2 4.4 4.4 0 0 0-.1-3.2s-1 0-3.3 1.3a11.2 11.2 0 0 0-6 0C6.5 1.6 5.5 1.6 5.5 1.6a4.4 4.4 0 0 0-.1 3.2A4.7 4.7 0 0 0 4.1 8c0 4.7 2.7 5.7 5.3 6-.6.4-.9 1.2-.8 2v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </span>
-              <span>GitHub</span>
-              <span class="muted">@saimanojakula28</span>
-            </a>
-
-            <a class="contact-link" href="tel:+1(561) 887-2783">
-              <span class="icon" aria-hidden="true">
-                <!-- Phone icon -->
-                <svg viewBox="0 0 24 24" fill="none">
-                  <path d="M6.5 3.8h2.2c.4 0 .8.3.9.7l.8 3c.1.4 0 .8-.3 1l-1.2 1c1.2 2.3 3.1 4.2 5.4 5.4l1-1.2c.3-.3.6-.4 1-.3l3 .8c.4.1.7.5.7.9v2.2c0 .6-.4 1-1 1C11 20.8 3.2 13 3.2 4.8c0-.6.4-1 1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
-                </svg>
-              </span>
-              <span>Phone</span>
-              <span class="muted">+1 (561) 887-2783</span>
-            </a>
+        <div class="project-card">
+          <div class="proj-num">01 / FEATURED</div>
+          <span class="proj-emoji">🎤</span>
+          <div class="proj-type">AI / Generative AI</div>
+          <h3>AI Mock Interview App</h3>
+          <p>AI-powered mock interview app that generates personalized questions based on your role and resume. Evaluates answers and provides structured feedback using Google Gemini.</p>
+          <div class="pl">
+            <a href="https://ai-mock-interview-app-7wdnpplq5qv4dkbaj3gg96.streamlit.app/" target="_blank" class="pl-btn"><span>Live Demo →</span></a>
           </div>
         </div>
 
-        
-      </div>
-    </section>
+        <div class="project-card">
+          <div class="proj-num">02 / ML</div>
+          <span class="proj-emoji">📰</span>
+          <div class="proj-type">Machine Learning</div>
+          <h3>Fake News Detection</h3>
+          <p>ML-based web app classifying news as Real or Fake using TF-IDF and Logistic Regression. Custom news-themed UI deployed live on Streamlit Cloud.</p>
+          <div class="pl">
+            <a href="https://fake-news-research-ywgyguffgq2yfpkujtumyx.streamlit.app/" target="_blank" class="pl-btn"><span>Live Demo →</span></a>
+            <a href="https://saimanojakula28.github.io/dataset/dataset.csv" target="_blank" class="pl-btn"><span>Dataset</span></a>
+          </div>
+        </div>
 
-    <footer class="footer">
-      <div class="glass footer-inner">
-        <span>© <span id="year"></span> Sai Manoj Akula</span>
+        <div class="project-card">
+          <div class="proj-num">03 / DATA</div>
+          <span class="proj-emoji">📊</span>
+          <div class="proj-type">Data Analytics</div>
+          <h3>Social Media Analytics</h3>
+          <p>Instagram Analytics Dashboard analyzing post performance, engagement, hashtag impact and audience behavior — driving content strategy through interactive data visualization.</p>
+          <div class="pl">
+            <a href="https://instagram-analytics-nldjmqis9ljsa3txmwybnw.streamlit.app/" target="_blank" class="pl-btn"><span>Live Demo →</span></a>
+            <a href="https://saimanojakula28.github.io/dataset/Instagram_data.csv" target="_blank" class="pl-btn"><span>Dataset</span></a>
+          </div>
+        </div>
+
       </div>
-    </footer>
-  </main>
+    </div>
+  </section>
+
+  <div class="divline"></div>
+
+  <!-- ── CERTIFICATIONS ── -->
+  <section id="certifications">
+    <div class="sw">
+      <p class="eyebrow reveal">Credentials</p>
+      <h2 class="s-title reveal"><em>CERTIFIED</em> &amp; PROVEN</h2>
+      <div class="certs-row stagger">
+        <div class="cert">
+          <div class="cert-badge">Juniper Networks</div>
+          <h3>Junos Associate Certification</h3>
+          <a href="assets/Junos certificate.pdf" target="_blank">View Certificate →</a>
+        </div>
+        <div class="cert">
+          <div class="cert-badge">Oracle</div>
+          <h3>Oracle Certification</h3>
+          <a href="assets/eCertificate.pdf oracle (2).pdf" target="_blank">View Certificate →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divline"></div>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact">
+    <div class="sw">
+      <p class="eyebrow reveal" style="justify-content:center">Contact</p>
+      <h2 class="s-title reveal">LET'S <em>CONNECT</em></h2>
+      <p class="s-sub reveal" style="margin:0 auto">Let's build something great. Reach out anytime.</p>
+      <div class="cc-grid stagger">
+        <a href="mailto:manoj5170743@gmail.com" class="cc">
+          <span class="cc-icon">✉️</span>
+          <div class="cc-label">Email</div>
+          <div class="cc-val">manoj5170743@gmail.com</div>
+        </a>
+        <a href="https://www.linkedin.com/in/sai-manoj-akula-b6622a223" target="_blank" class="cc">
+          <span class="cc-icon">💼</span>
+          <div class="cc-label">LinkedIn</div>
+          <div class="cc-val">/Sai Manoj Akula</div>
+        </a>
+        <a href="https://github.com/saimanojakula28" target="_blank" class="cc">
+          <span class="cc-icon">🐙</span>
+          <div class="cc-label">GitHub</div>
+          <div class="cc-val">@saimanojakula28</div>
+        </a>
+        <a href="tel:+15618872783" class="cc">
+          <span class="cc-icon">📱</span>
+          <div class="cc-label">Phone</div>
+          <div class="cc-val">+1 (561) 887-2783</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 <span>Sai Manoj Akula</span> — Designed with passion &amp; precision
+  </footer>
 
   <script src="script.js"></script>
 </body>
